@@ -130,9 +130,9 @@ TRIVYADAPTERVERSION=v0.40.1
 NODEBUILDIMAGE=node:22.22.3
 
 # version of registry for pulling the source code
-REGISTRY_SRC_TAG=v2.8.3-harbor.4
+REGISTRY_SRC_TAG=v2.8.3-harbor.4-wisson.1
 # source of upstream distribution code
-DISTRIBUTION_SRC=https://github.com/goharbor/distribution.git
+DISTRIBUTION_SRC=https://github.com/WongHX/distribution.git
 
 # dependency binaries
 REGISTRYURL=
